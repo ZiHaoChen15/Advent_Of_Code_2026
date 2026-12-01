@@ -21,7 +21,9 @@ public class AoC_2026_day1part1 {
                 counts.set(index, counts.get(index) + 1);
             }
         }
-
+// mV is most counted value, mC is the actual count for that value.
+// sV is second most counted value, sV is the actual count.
+// tC is the third most counted value, tC is the actual count.
         String mV = null;
         int mC = 0;
         String sV = null;
@@ -30,6 +32,8 @@ public class AoC_2026_day1part1 {
         int tC = 0;
 
         for (int count = 0; count < values.size(); count++) {
+// cV is the value currently in iteration.
+// cCount is the count of the value in iteration. I don't want to do cC cuz I dislike the double c, personal preferrence.
             String cV = values.get(count);
             int cCount = counts.get(count);
 
