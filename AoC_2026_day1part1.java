@@ -22,8 +22,8 @@ public class AoC_2026_day1part1 {
             }
         }
 // mV is most counted value, mC is the actual count for that value.
-// sV is second most counted value, sV is the actual count.
-// tC is the third most counted value, tC is the actual count.
+// sV is second most counted value, sC is the actual count.
+// tV is the third most counted value, tC is the actual count.
         String mV = null;
         int mC = 0;
         String sV = null;
