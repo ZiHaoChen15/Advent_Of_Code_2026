@@ -51,8 +51,8 @@ public class AoC_2026_day1part1 {
             }
         }
 
-        System.out.println(mCommonVal + " appeared " + mCCount + " times");
-        System.out.println(sCommonVal + " appeared " + sCCount + " times");
-        System.out.println(tCommonVal + " appeared " + tCCount + " times");
+        System.out.println(mCommonVal + " appeared the most times");
+        System.out.println(sCommonVal + " appeared the second most times");
+        System.out.println(tCommonVal + " appeared the third most times");
     }
 }
