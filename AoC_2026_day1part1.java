@@ -21,42 +21,38 @@ public class AoC_2026_day1part1 {
                 counts.set(index, counts.get(index) + 1);
             }
         }
-// mV is most counted value, mC is the actual count for that value.
-// sV is second most counted value, sC is the actual count.
-// tV is the third most counted value, tC is the actual count.
-        String mV = null;
-        int mC = 0;
-        String sV = null;
-        int sC = 0;
-        String tV = null;
-        int tC = 0;
+
+        String mCommonVal = null;
+        int mCCount = 0;
+        String sCommonVal = null;
+        int sCCount = 0;
+        String tCommonVal = null;
+        int tCCount = 0;
 
         for (int count = 0; count < values.size(); count++) {
-// cV is the value currently in iteration.
-// cCount is the count of the value in iteration. I don't want to do cC cuz I dislike the double c, personal preferrence.
-            String cV = values.get(count);
-            int cCount = counts.get(count);
+            String currentVal = values.get(count);
+            int currentCount = counts.get(count);
 
-            if (cCount > mC) {
-                tV = sV;
-                tC = sC;
-                sV = mV;
-                sC = mC;
-                mV = cV;
-                mC = cCount;
-            } else if (cCount > sC) {
-                tV = sV;
-                tC = sC;
-                sV = cV;
-                sC = cCount;
-            } else if (cCount > tC) {
-                tV = cV;
-                tC = cCount;
+            if (currentCount > mCCount) {
+                tCommonVal = sCommonVal;
+                tCCount = sCCount;
+                sCommonVal = mCommonVal;
+                sCCount = mCCount;
+                mCommonVal = currentVal;
+                mCCount = currentCount;
+            } else if (currentCount > sCCount) {
+                tCommonVal = sCommonVal;
+                tCCount = sCCount;
+                sCommonVal = currentVal;
+                sCCount = currentCount;
+            } else if (currentCount > tCCount) {
+                tCommonVal = currentVal;
+                tCCount = currentCount;
             }
         }
 
-        System.out.println(mV + " appeared " + mC + " times");
-        System.out.println(sV + " appeared " + sC + " times");
-        System.out.println(tV + " appeared " + tC + " times");
+        System.out.println(mCommonVal + " appeared " + mCCount + " times");
+        System.out.println(sCommonVal + " appeared " + sCCount + " times");
+        System.out.println(tCommonVal + " appeared " + tCCount + " times");
     }
 }
