@@ -19,3 +19,9 @@ END {
     }
     print total + 0
 }' large_input_day3.txt
+
+# Notes:
+# Create a 2D grid with awk.
+# Literate through every "#" to pick a corner.
+# Use if-statements to check for other corners.
+# print the result using awk.
