@@ -10,6 +10,8 @@ public class AoC_2026_day3part2 {
 
     record Point(int r, int c) {}
 
+    // You can make this more efficient by using Hashset for searches.
+    
     public static int countAllSquares(List<String> grid) {
         List<Point> trees = new ArrayList<>();
         for (int r = 0; r < grid.size(); r++) {
